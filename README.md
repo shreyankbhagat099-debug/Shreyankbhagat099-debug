@@ -1,16 +1,22 @@
-## Hi there 👋
+About Me
 
-<!--
-**shreyankbhagat099-debug/Shreyankbhagat099-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm currently pursuing a BBA in Business Analytics (IBM) at Techno India University.
 
-Here are some ideas to get you started:
+Education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BBA – Business Analytics (IBM) — Techno India University
+- 📚 Class 12 – Arts — Chinmaya Vidyalaya | 83%
+- 🏫 Class 10 — St. Michael's Anglo-Indian School | 70%
+
+Career Goal
+
+I aspire to pursue an MBA in Finance and build a career combining Finance, Business Analytics, and FinTech.
+
+Interests
+
+- Finance & Investment
+- Business Analytics
+- FinTech
+- Data-driven decision making
+
+«This GitHub profile documents my learning journey, projects, and skills as I grow toward my career goals.»
